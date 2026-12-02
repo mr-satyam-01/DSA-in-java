@@ -20,20 +20,34 @@ public class Practice {
 
 //==============================================================================================================
 //print count 1 to n times
-//--------------------------------------------------------------------------
-public static void main(String[] args) {
-    counting(0,10);
-}
-static void counting(int i, int n){
-    if(i==n){
-        return;
-    }
-    System.out.println(i);
-    counting(i+1,n);
-}
-}
+// //--------------------------------------------------------------------------
+// public static void main(String[] args) {
+//     counting(0,10);
+// }
+// static void counting(int i, int n){
+//     if(i==n){
+//         return;
+//     }
+//     System.out.println(i);
+//     counting(i+1,n);
+// }
+// }
 
 
 //==============================================================================================================
-//print count 1 to n times
+//print sum of n numbers
 //--------------------------------------------------------------------------
+public static void main(String[] args) {
+   System.out.println(sum(5));
+}
+
+static int sum(int n){
+    if(n==0){
+        return 0;
+    }else{
+        return n + sum(n-1);
+    }
+}
+}
+
+
