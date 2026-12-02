@@ -37,17 +37,33 @@ public class Practice {
 //==============================================================================================================
 //print sum of n numbers
 //--------------------------------------------------------------------------
+// public static void main(String[] args) {
+//    System.out.println(sum(5));
+// }
+
+// static int sum(int n){
+//     if(n==0){
+//         return 0;
+//     }else{
+//         return n + sum(n-1);
+//     }
+// }
+// }
+
+
+// cd "/Users/satyamkumar/Documents/DSA in JAVA/DSA in JAVA"
+//==============================================================================================================
+//print factorial of n numbers
+//--------------------------------------------------------------------------
 public static void main(String[] args) {
-   System.out.println(sum(5));
+    System.out.println(fact(5));
 }
 
-static int sum(int n){
+static int fact(int n){
     if(n==0){
-        return 0;
+        return 1;
     }else{
-        return n + sum(n-1);
+        return n * fact(n-1);
     }
 }
 }
-
-
